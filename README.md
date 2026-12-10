@@ -66,4 +66,3 @@ I build systems that turn raw physical data into decisions. My work spans bare-m
 
 My development environment is in [**Dotfiles**](https://github.com/GeorgeKiritsis/Dotfiles), the macOS configuration I work in every day.
 
-<img src="setup.png" alt="Development environment: kitty, tmux and zsh on macOS with yabai" width="100%" />
