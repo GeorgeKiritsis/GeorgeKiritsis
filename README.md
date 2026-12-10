@@ -56,6 +56,10 @@ I build systems that turn raw physical data into decisions. My work spans bare-m
 
 - **Official HNMS weather app** (Android · iOS · Web): sole developer across the full stack, from the GRIB-processing backend to the AI-powered map engine and the mobile client.
 
+### Hackathons
+
+- **[Thread AI](https://thread-ai-athens.vercel.app/)** · *Apps4Athens 3.0, City of Athens*: readiness planner for life events such as opening a café, moving house or going freelance. Describe the goal and it builds an ordered, source-linked action plan from the national Mitos registry of administrative procedures, with shared documents, parallelizable steps, and official values kept apart from estimates.
+
 ---
 
 ### Toolbox
@@ -65,4 +69,3 @@ I build systems that turn raw physical data into decisions. My work spans bare-m
 </p>
 
 My development environment is in [**Dotfiles**](https://github.com/GeorgeKiritsis/Dotfiles), the macOS configuration I work in every day.
-
