@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="banner.png" alt="" width="100%" />
 
 # Georgios Kyritsis
 
@@ -10,6 +9,8 @@ Software Engineer · ML Researcher · Athens, Greece
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0001--4686--2760-111?style=flat-square&logo=orcid&logoColor=A6CE39)](https://orcid.org/0009-0001-4686-2760)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-giorgoskiritsis-111?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/giorgoskiritsis/)
 [![Email](https://img.shields.io/badge/Email-georgekiritsis5%40gmail.com-111?style=flat-square&logo=gmail&logoColor=white)](mailto:georgekiritsis5@gmail.com)
+
+<img src="banner.png" alt="" width="100%" />
 
 </div>
 
