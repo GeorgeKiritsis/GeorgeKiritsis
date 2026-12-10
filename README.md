@@ -57,7 +57,9 @@ I build systems that turn raw physical data into decisions. My work spans bare-m
 ### Toolbox
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,rust,python,ts,pytorch,tensorflow,sklearn,opengl,fastapi,nginx,linux,git,latex&perline=14" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,rust,python,ts,pytorch,tensorflow,sklearn,fastapi,nginx,linux,git,latex&perline=13" />
 </p>
 
 My development environment is in [**Dotfiles**](https://github.com/GeorgeKiritsis/Dotfiles), the macOS configuration I work in every day.
+
+<img src="setup.png" alt="Development environment: kitty, tmux and zsh on macOS with yabai" width="100%" />
