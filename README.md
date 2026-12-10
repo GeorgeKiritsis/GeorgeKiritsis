@@ -1,6 +1,8 @@
 <div align="center">
 
-# Giorgos Kiritsis
+<img src="banner.png" alt="" width="100%" />
+
+# Georgios Kyritsis
 
 Software Engineer · ML Researcher · Athens, Greece
 
@@ -39,11 +41,11 @@ I build systems that turn raw physical data into decisions. My work spans bare-m
 
 ### Research systems
 
-- **Ikaros:** custom flight data recorder built on an STM32F405 PCB, with bare-metal firmware for Mahony AHRS and Kalman filtering and logging at 100 Hz.
-- **Skyris:** C++20 / OpenGL 4.6 engine for deterministic flight replay, with PBR, ECS, adaptive-LOD terrain and Lua scripting.
-- **Phase-Aware Isolation Forest:** flags pilot-error events separately for each flight phase, benchmarked against LOF and One-Class SVM.
+- **Ikaros:** custom flight data recorder built on an STM32F405 PCB, with bare-metal firmware for Mahony AHRS and Kalman filtering and logging at 100 Hz. [Deep-dive →](https://georgekiritsis.com/writing/ikaros-flight-computer.html)
+- **Skyris:** C++20 / OpenGL 4.6 engine for deterministic flight replay, with PBR, ECS, adaptive-LOD terrain and Lua scripting. [Deep-dive →](https://georgekiritsis.com/writing/skyris-engine.html)
+- **Phase-Aware Isolation Forest:** flags pilot-error events separately for each flight phase, benchmarked against LOF and One-Class SVM. [Deep-dive →](https://georgekiritsis.com/writing/phase-aware-anomaly-detection.html)
 
-*Code to be released alongside the publications.*
+*Code to be released alongside the publications. More long-form writing at [georgekiritsis.com/writing](https://georgekiritsis.com/writing/).*
 
 ### Production
 
