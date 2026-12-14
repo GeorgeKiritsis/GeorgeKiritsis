@@ -35,9 +35,9 @@ I build systems that turn raw physical data into decisions. My work spans bare-m
 ### Research systems
 
 <p align="center">
-  <a href="https://georgekiritsis.com/writing/ikaros-flight-computer.html"><img src="assets/ikaros.svg" alt="Ikaros" width="32.5%" /></a>
-  <a href="https://georgekiritsis.com/writing/skyris-engine.html"><img src="assets/skyris.svg" alt="Skyris" width="32.5%" /></a>
-  <a href="https://georgekiritsis.com/writing/phase-aware-anomaly-detection.html"><img src="assets/anomaly.svg" alt="Phase-Aware Isolation Forest" width="32.5%" /></a>
+  <a href="https://georgekiritsis.com/writing/ikaros-flight-computer.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ikaros-dark.svg"><img src="assets/ikaros-light.svg" alt="Ikaros" width="32.5%" /></picture></a>
+  <a href="https://georgekiritsis.com/writing/skyris-engine.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skyris-dark.svg"><img src="assets/skyris-light.svg" alt="Skyris" width="32.5%" /></picture></a>
+  <a href="https://georgekiritsis.com/writing/phase-aware-anomaly-detection.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/anomaly-dark.svg"><img src="assets/anomaly-light.svg" alt="Phase-Aware Isolation Forest" width="32.5%" /></picture></a>
 </p>
 
 <p align="center"><sub><i>Code to be released alongside the publications. More long-form writing at <a href="https://georgekiritsis.com/writing/">georgekiritsis.com/writing</a>.</i></sub></p>
@@ -45,10 +45,10 @@ I build systems that turn raw physical data into decisions. My work spans bare-m
 ### Open source
 
 <p align="center">
-  <a href="https://github.com/Scribe-IDE/Scribe"><img src="assets/scribe.svg" alt="Scribe" width="49%" /></a>
-  <a href="https://github.com/GeorgeKiritsis/Csv.h"><img src="assets/csv.svg" alt="csv.h" width="49%" /></a>
-  <a href="https://github.com/GeorgeKiritsis/folio.nvim"><img src="assets/folio.svg" alt="folio.nvim" width="49%" /></a>
-  <a href="https://github.com/GeorgeKiritsis/Apple-Silicon-Opengl-Setup-Script"><img src="assets/opengl.svg" alt="Apple Silicon OpenGL Setup" width="49%" /></a>
+  <a href="https://github.com/Scribe-IDE/Scribe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/scribe-dark.svg"><img src="assets/scribe-light.svg" alt="Scribe" width="49%" /></picture></a>
+  <a href="https://github.com/GeorgeKiritsis/Csv.h"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/csv-dark.svg"><img src="assets/csv-light.svg" alt="csv.h" width="49%" /></picture></a>
+  <a href="https://github.com/GeorgeKiritsis/folio.nvim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/folio-dark.svg"><img src="assets/folio-light.svg" alt="folio.nvim" width="49%" /></picture></a>
+  <a href="https://github.com/GeorgeKiritsis/Apple-Silicon-Opengl-Setup-Script"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/opengl-dark.svg"><img src="assets/opengl-light.svg" alt="Apple Silicon OpenGL Setup" width="49%" /></picture></a>
 </p>
 
 <p align="center"><sub>Scribe has its own site: <a href="https://scribe.georgekiritsis.com">scribe.georgekiritsis.com</a></sub></p>
@@ -56,8 +56,8 @@ I build systems that turn raw physical data into decisions. My work spans bare-m
 ### Production & hackathons
 
 <p align="center">
-  <img src="assets/hnms.svg" alt="Official HNMS weather app (Android, iOS, Web)" width="49%" />
-  <a href="https://thread-ai-athens.vercel.app/"><img src="assets/thread.svg" alt="Thread AI" width="49%" /></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hnms-dark.svg"><img src="assets/hnms-light.svg" alt="HNMS weather app" width="49%" /></picture>None
+  <a href="https://thread-ai-athens.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/thread-dark.svg"><img src="assets/thread-light.svg" alt="Thread AI" width="49%" /></picture></a>
 </p>
 
 ### Toolbox
