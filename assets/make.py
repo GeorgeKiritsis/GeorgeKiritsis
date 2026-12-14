@@ -64,28 +64,6 @@ def card(name, w, h, label, title, desc, tags, accent, link_text=None, seed=0, d
     open(os.path.join(OUT, name + ".svg"), "w").write(svg)
 
 
-def stats(name, items):
-    w, h = 880, 112
-    cell = w / len(items)
-    body = []
-    for i, (big, small, accent) in enumerate(items):
-        cx = cell * i + cell / 2
-        if i:
-            body.append(f'<line x1="{cell * i}" y1="26" x2="{cell * i}" y2="{h - 26}" stroke="{BORDER}"/>')
-        body.append(f'<text x="{cx}" y="54" text-anchor="middle" font-family="{SANS}" font-size="26" font-weight="700" fill="{accent}">{esc(big)}</text>')
-        body.append(f'<text x="{cx}" y="80" text-anchor="middle" font-family="{MONO}" font-size="11.5" fill="{DIM}" letter-spacing="0.6">{esc(small)}</text>')
-    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">'
-           f'<rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="12" fill="{BG}" stroke="{BORDER}"/>'
-           + "".join(body) + "</svg>")
-    open(os.path.join(OUT, name + ".svg"), "w").write(svg)
-
-
-stats("highlights", [
-    ("8.9 / 10", "B.SC. CS · HAFA 2026", ORANGE),
-    ("100 / 100", "BEST THESIS AWARD", GREEN),
-    ("3", "PUBLICATIONS", ORANGE),
-    ("16.3M", "FUZZ RUNS, 0 ERRORS", GREEN),
-])
 
 W, H = 430, 208
 card("scribe", W, H, "OPEN SOURCE · SCRIBE-IDE", "Scribe",

@@ -6,14 +6,10 @@
 
 **Software Engineer · ML Researcher** · Athens, Greece
 
-[![Website](https://img.shields.io/badge/georgekiritsis.com-111?style=for-the-badge&logo=googlechrome&logoColor=f0913a)](https://georgekiritsis.com)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0001--4686--2760-111?style=for-the-badge&logo=orcid&logoColor=A6CE39)](https://orcid.org/0009-0001-4686-2760)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-giorgoskiritsis-111?style=for-the-badge&logo=linkedin&logoColor=8fc79a)](https://www.linkedin.com/in/giorgoskiritsis/)
-[![Email](https://img.shields.io/badge/Email-georgekiritsis5%40gmail.com-111?style=for-the-badge&logo=gmail&logoColor=f0913a)](mailto:georgekiritsis5@gmail.com)
-
-<br />
-
-<img src="assets/highlights.svg" alt="GPA 8.9/10 · Best Thesis 100/100 · 3 publications · 16.3M fuzz runs with no errors" width="100%" />
+[![Website](https://img.shields.io/badge/georgekiritsis.com-111?style=flat-square&logo=googlechrome&logoColor=f0913a)](https://georgekiritsis.com)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0001--4686--2760-111?style=flat-square&logo=orcid&logoColor=A6CE39)](https://orcid.org/0009-0001-4686-2760)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-giorgoskiritsis-111?style=flat-square&logo=linkedin&logoColor=8fc79a)](https://www.linkedin.com/in/giorgoskiritsis/)
+[![Email](https://img.shields.io/badge/Email-georgekiritsis5%40gmail.com-111?style=flat-square&logo=gmail&logoColor=f0913a)](mailto:georgekiritsis5@gmail.com)
 
 </div>
 
@@ -21,11 +17,11 @@
 
 I build systems that turn raw physical data into decisions. My work spans bare-metal flight recorders, real-time 3D engines and ML models that run on operational weather forecasts. I am usually writing C, C++ or Rust, and Python when I need to learn something from the data.
 
-![Anomaly detection](https://img.shields.io/badge/time--series_anomaly_detection-1a1a1a?style=flat-square&labelColor=f0913a&label=%E2%97%86)
-![Weather ML](https://img.shields.io/badge/ML_for_weather_%26_physical_systems-1a1a1a?style=flat-square&labelColor=8fc79a&label=%E2%97%86)
-![Aerial robotics](https://img.shields.io/badge/perception_%26_autonomy_for_aerial_robotics-1a1a1a?style=flat-square&labelColor=f0913a&label=%E2%97%86)
+**Research interests:** time-series anomaly detection · ML for weather and physical systems · learning-based perception and autonomy for aerial robotics
 
-**B.Sc. in Computer Science**, Hellenic Air Force Academy, 2026 · GPA 8.9/10 · 🏆 **Best Thesis award** of the graduating class (100/100)
+### Education
+
+**B.Sc. in Computer Science**, Hellenic Air Force Academy, 2026 · GPA 8.9/10 · **Best Thesis award** of the graduating class (100/100)
 
 ### Publications
 
@@ -35,6 +31,16 @@ I build systems that turn raw physical data into decisions. My work spans bare-m
   <sub>Journal · *Simulation Modelling Practice and Theory* (Elsevier)</sub> &nbsp;![Under review](https://img.shields.io/badge/under_review-f0913a?style=flat-square)
 - **Skyris: Deterministic Replay and In-Place Correction for Aircraft Flight-Training Debriefing**<br />
   <sub>Journal · *Journal of Aerospace Information Systems* (AIAA)</sub> &nbsp;![Under review](https://img.shields.io/badge/under_review-f0913a?style=flat-square)
+
+### Research systems
+
+<p align="center">
+  <a href="https://georgekiritsis.com/writing/ikaros-flight-computer.html"><img src="assets/ikaros.svg" alt="Ikaros" width="32.5%" /></a>
+  <a href="https://georgekiritsis.com/writing/skyris-engine.html"><img src="assets/skyris.svg" alt="Skyris" width="32.5%" /></a>
+  <a href="https://georgekiritsis.com/writing/phase-aware-anomaly-detection.html"><img src="assets/anomaly.svg" alt="Phase-Aware Isolation Forest" width="32.5%" /></a>
+</p>
+
+<p align="center"><sub><i>Code to be released alongside the publications. More long-form writing at <a href="https://georgekiritsis.com/writing/">georgekiritsis.com/writing</a>.</i></sub></p>
 
 ### Open source
 
@@ -46,16 +52,6 @@ I build systems that turn raw physical data into decisions. My work spans bare-m
 </p>
 
 <p align="center"><sub>Scribe has its own site: <a href="https://scribe.georgekiritsis.com">scribe.georgekiritsis.com</a></sub></p>
-
-### Research systems
-
-<p align="center">
-  <a href="https://georgekiritsis.com/writing/ikaros-flight-computer.html"><img src="assets/ikaros.svg" alt="Ikaros" width="32.5%" /></a>
-  <a href="https://georgekiritsis.com/writing/skyris-engine.html"><img src="assets/skyris.svg" alt="Skyris" width="32.5%" /></a>
-  <a href="https://georgekiritsis.com/writing/phase-aware-anomaly-detection.html"><img src="assets/anomaly.svg" alt="Phase-Aware Isolation Forest" width="32.5%" /></a>
-</p>
-
-<p align="center"><sub><i>Code to be released alongside the publications. More long-form writing at <a href="https://georgekiritsis.com/writing/">georgekiritsis.com/writing</a>.</i></sub></p>
 
 ### Production & hackathons
 
