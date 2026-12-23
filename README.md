@@ -22,7 +22,7 @@ I build systems that turn raw physical data into decisions. My work spans bare-m
 ### Education
 
 **B.Sc. in Computer Science**, Hellenic Air Force Academy, 2026 · GPA 8.9/10 · **Best Thesis award** of the graduating class (100/100)<br />
-<sub>Thesis advisor: Panagiotis Karampelas</sub>
+<sub>Thesis advisor: Panagiotis Karampelas, Associate Professor</sub>
 
 ### Publications
 
