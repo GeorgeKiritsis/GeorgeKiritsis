@@ -9,7 +9,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-giorgoskiritsis-111?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/giorgoskiritsis/)
 [![Email](https://img.shields.io/badge/Email-georgekiritsis5%40gmail.com-111?style=flat-square&logo=gmail&logoColor=white)](mailto:georgekiritsis5@gmail.com)
 
-<img src="banner.png" alt="" width="100%" />
+<img src="banner.gif" alt="" width="100%" />
 
 </div>
 
