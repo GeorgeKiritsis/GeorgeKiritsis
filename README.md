@@ -1,8 +1,6 @@
 <div align="center">
 
-# Georgios Kyritsis
-
-**Software Engineer | Systems Engineering · Applied ML · Aerospace** · Athens, Greece
+<img src="header.svg" alt="Georgios Kyritsis · Software Engineer | Systems Engineering · Applied ML · Aerospace · Athens, Greece" width="100%" />
 
 [![Website](https://img.shields.io/badge/georgekiritsis.com-111?style=flat-square&logo=googlechrome&logoColor=white)](https://georgekiritsis.com)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0001--4686--2760-111?style=flat-square&logo=orcid&logoColor=A6CE39)](https://orcid.org/0009-0001-4686-2760)
