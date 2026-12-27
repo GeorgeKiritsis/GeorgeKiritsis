@@ -77,6 +77,9 @@ My work spans bare-metal flight recorders, real-time 3D engines and ML models th
 - 🕹️ &nbsp;**[CHIP-8 Emulator](https://github.com/GeorgeKiritsis/Chip-8-Emulator)** *(unfinished)* &nbsp;<sub>C99 · SDL2</sub><br />
   CHIP-8 interpreter in C. The SDL2 window and main loop work; the CPU is next.<br />
   [Roadmap →](https://github.com/GeorgeKiritsis/Chip-8-Emulator#roadmap)
+- 🏓 &nbsp;**[Pong](https://github.com/GeorgeKiritsis/Pong_C)** *(unfinished)* &nbsp;<sub>C99 · SDL2</sub><br />
+  Two-player Pong with pixel-font menus and character customisation: each player picks their paddle colour before the match.<br />
+  [Roadmap →](https://github.com/GeorgeKiritsis/Pong_C#roadmap)
 
 ### ~/coursework
 
