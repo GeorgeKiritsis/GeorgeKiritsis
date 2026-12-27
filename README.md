@@ -7,6 +7,18 @@
 <a href="https://www.linkedin.com/in/giorgoskiritsis/"><img src="chip-linkedin.svg" alt="LinkedIn: giorgoskiritsis" /></a>
 <a href="mailto:georgekiritsis5@gmail.com"><img src="chip-email.svg" alt="Email: georgekiritsis5@gmail.com" /></a>
 
+<p>
+  <a href="#about"><b>About</b></a> ·
+  <a href="#education"><b>Education</b></a> ·
+  <a href="#publications"><b>Publications</b></a> ·
+  <a href="#research"><b>Research</b></a> ·
+  <a href="#open-source"><b>Open source</b></a> ·
+  <a href="#coursework"><b>Coursework</b></a> ·
+  <a href="#production"><b>Production</b></a> ·
+  <a href="#hackathons"><b>Hackathons</b></a> ·
+  <a href="#toolbox"><b>Toolbox</b></a>
+</p>
+
 </div>
 
 ### ~/about
