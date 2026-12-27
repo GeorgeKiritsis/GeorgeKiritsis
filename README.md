@@ -2,10 +2,10 @@
 
 <img src="header.svg" alt="Georgios Kyritsis · Software Engineer | Systems Engineering · Applied ML · Aerospace · Athens, Greece" width="100%" />
 
-[![Website](https://img.shields.io/badge/georgekiritsis.com-111?style=flat-square&logo=googlechrome&logoColor=white)](https://georgekiritsis.com)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0001--4686--2760-111?style=flat-square&logo=orcid&logoColor=A6CE39)](https://orcid.org/0009-0001-4686-2760)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-giorgoskiritsis-111?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/giorgoskiritsis/)
-[![Email](https://img.shields.io/badge/Email-georgekiritsis5%40gmail.com-111?style=flat-square&logo=gmail&logoColor=white)](mailto:georgekiritsis5@gmail.com)
+<a href="https://georgekiritsis.com"><img src="chip-web.svg" alt="Website: georgekiritsis.com" /></a>
+<a href="https://orcid.org/0009-0001-4686-2760"><img src="chip-orcid.svg" alt="ORCID: 0009-0001-4686-2760" /></a>
+<a href="https://www.linkedin.com/in/giorgoskiritsis/"><img src="chip-linkedin.svg" alt="LinkedIn: giorgoskiritsis" /></a>
+<a href="mailto:georgekiritsis5@gmail.com"><img src="chip-email.svg" alt="Email: georgekiritsis5@gmail.com" /></a>
 
 </div>
 
