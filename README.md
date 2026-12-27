@@ -22,51 +22,53 @@ My work spans bare-metal flight recorders, real-time 3D engines and ML models th
 
 ### ~/publications
 
-- **The Use of Artificial Intelligence in Military Simulation Training: Techniques, Applications, and Future Directions**<br />
+- 📕 &nbsp;**The Use of Artificial Intelligence in Military Simulation Training: Techniques, Applications, and Future Directions**<br />
   <sub>Book chapter · Springer · 2026</sub>
-- **From Raw Telemetry to Mission Debriefing: A 3D Visualization Engine and the End-to-End Pipeline for UAS Search-and-Rescue Training Analysis**<br />
+- 📄 &nbsp;**From Raw Telemetry to Mission Debriefing: A 3D Visualization Engine and the End-to-End Pipeline for UAS Search-and-Rescue Training Analysis**<br />
   <sub>Journal · *Simulation Modelling Practice and Theory* (Elsevier) · under review</sub>
-- **Skyris: Deterministic Replay and In-Place Correction for Aircraft Flight-Training Debriefing**<br />
+- 📄 &nbsp;**Skyris: Deterministic Replay and In-Place Correction for Aircraft Flight-Training Debriefing**<br />
   <sub>Journal · *Journal of Aerospace Information Systems* (AIAA) · under review</sub>
 
 ### ~/research
 
-- **Ikaros** &nbsp;<sub>STM32F405 · C</sub><br />
+- 🛠 &nbsp;**Ikaros** &nbsp;<sub>STM32F405 · C</sub><br />
   Flight data recorder on a custom PCB: bare-metal Mahony AHRS and Kalman filtering, logging at 100 Hz. [Write-up →](https://georgekiritsis.com/writing/ikaros-flight-computer.html)
-- **Skyris** &nbsp;<sub>C++20 · OpenGL 4.6</sub><br />
+- 🎮 &nbsp;**Skyris** &nbsp;<sub>C++20 · OpenGL 4.6</sub><br />
   Deterministic flight-replay engine with PBR, ECS, adaptive-LOD terrain and Lua scripting. [Write-up →](https://georgekiritsis.com/writing/skyris-engine.html)
-- **Phase-Aware Isolation Forest**<br />
+- 🌲 &nbsp;**Phase-Aware Isolation Forest**<br />
   Flags pilot-error events separately for each flight phase, benchmarked against LOF and One-Class SVM. [Write-up →](https://georgekiritsis.com/writing/phase-aware-anomaly-detection.html)
 
 <sub>Code to be released alongside the publications. More writing at [georgekiritsis.com/writing](https://georgekiritsis.com/writing/).</sub>
 
 ### ~/open-source
 
-- **[Scribe](https://github.com/Scribe-IDE/Scribe)** &nbsp;<a href="https://github.com/Scribe-IDE/Scribe/stargazers"><img src="https://img.shields.io/github/stars/Scribe-IDE/Scribe?style=flat-square&label=%E2%98%85&labelColor=161514&color=2a2825" alt="Scribe stars" align="center" /></a> &nbsp;<sub>Rust · TypeScript · Tauri 2</sub><br />
+- 📝 &nbsp;**[Scribe](https://github.com/Scribe-IDE/Scribe)** &nbsp;<a href="https://github.com/Scribe-IDE/Scribe/stargazers"><img src="https://img.shields.io/github/stars/Scribe-IDE/Scribe?style=flat-square&label=%E2%98%85%20stars&color=f0b429" alt="Scribe stars" align="center" /></a> &nbsp;<sub>Rust · TypeScript · Tauri 2</sub><br />
   Offline LaTeX + Python editor that keeps papers reproducible: notebook figures and values flow into the PDF, and only stale notebooks rerun. [scribe.georgekiritsis.com →](https://scribe.georgekiritsis.com)
-- **[glassbox](https://github.com/GeorgeKiritsis/glassbox)** &nbsp;<sub>JavaScript · Agent Skills</sub><br />
+- 🔬 &nbsp;**[glassbox](https://github.com/GeorgeKiritsis/glassbox)** &nbsp;<sub>JavaScript · Agent Skills</sub><br />
   Claude Code skill that explains a CS idea by running it, as step-through figures built from the real computation. [Gallery →](https://georgekiritsis.github.io/glassbox/)
-- **[Living Athens](https://github.com/GeorgeKiritsis/Living-Athens)** &nbsp;<sub>TypeScript · three.js · Cloudflare Workers</sub><br />
+- 🏛️ &nbsp;**[Living Athens](https://github.com/GeorgeKiritsis/Living-Athens)** &nbsp;<sub>TypeScript · three.js · Cloudflare Workers</sub><br />
   Central Athens in 3D, with live planes, buses, metro and tram under the real sun and weather. [living-athens.georgekiritsis.com →](https://living-athens.georgekiritsis.com/)
-- **[csv.h](https://github.com/GeorgeKiritsis/Csv.h)** &nbsp;<sub>C99</sub><br />
+- ⚡ &nbsp;**[csv.h](https://github.com/GeorgeKiritsis/Csv.h)** &nbsp;<sub>C99</sub><br />
   Single-header RFC 4180 CSV library with a zero-allocation streaming core, fuzzed clean and 2.6–4.3× faster than libcsv.
-- **[folio.nvim](https://github.com/GeorgeKiritsis/folio.nvim)** &nbsp;<sub>Lua · Python</sub><br />
+- 📓 &nbsp;**[folio.nvim](https://github.com/GeorgeKiritsis/folio.nvim)** &nbsp;<sub>Lua · Python</sub><br />
   Jupyter notebooks in Neovim, with outputs, LaTeX and plots rendered inline.
-- **[Apple Silicon OpenGL Setup](https://github.com/GeorgeKiritsis/Apple-Silicon-Opengl-Setup-Script)** &nbsp;<sub>Shell · C</sub><br />
+- 🍎 &nbsp;**[Apple Silicon OpenGL Setup](https://github.com/GeorgeKiritsis/Apple-Silicon-Opengl-Setup-Script)** &nbsp;<sub>Shell · C</sub><br />
   One-command OpenGL toolchain (GLFW, GLAD, cglm, sokol) for ARM Macs.
 
 ### ~/production
 
-- **Official HNMS weather app** &nbsp;<sub>Android · iOS · Web</sub><br />
+- 🌦️ &nbsp;**Official HNMS weather app** &nbsp;<sub>Android · iOS · Web</sub><br />
   Sole developer across the full stack, from the GRIB-processing backend to the AI-powered map engine and the mobile client.
 
 ### ~/hackathons
 
-- **[Thread AI](https://thread-ai-athens.vercel.app/)** &nbsp;<sub>Apps4Athens 3.0 · City of Athens</sub><br />
+- 🧵 &nbsp;**[Thread AI](https://thread-ai-athens.vercel.app/)** &nbsp;<sub>Apps4Athens 3.0 · City of Athens</sub><br />
   Readiness planner for life events such as opening a café or going freelance, built from the national Mitos registry of procedures.
 
 ### ~/toolbox
 
-<img src="toolbox.svg" alt="Toolbox: C, C++, Rust, Python, TypeScript; PyTorch, TensorFlow, scikit-learn; OpenGL, three.js; STM32, bare-metal C; FastAPI, nginx, Linux, Git; LaTeX, Neovim" width="100%" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,rust,python,ts,pytorch,tensorflow,sklearn,fastapi,nginx,linux,git,latex&perline=13" />
+</p>
 
 <p align="center"><sub>My development environment is in <a href="https://github.com/GeorgeKiritsis/Dotfiles"><b>Dotfiles</b></a>, the macOS configuration I work in every day.</sub></p>
