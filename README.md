@@ -9,55 +9,64 @@
 
 </div>
 
-### About
+### ~/about
 
-I build systems that turn raw physical data into decisions. My work spans bare-metal flight recorders, real-time 3D engines and ML models that run on operational weather forecasts. I am usually writing C, C++ or Rust, and Python when I need to learn something from the data.
+My work spans bare-metal flight recorders, real-time 3D engines and ML models that run on operational weather forecasts.
 
 **Research interests:** time-series anomaly detection · ML for weather and physical systems · learning-based perception and autonomy for aerial robotics
 
-### Education
+### ~/education
 
 **B.Sc. in Computer Science**, Hellenic Air Force Academy, 2026 · GPA 8.9/10 · **Best Thesis award** of the graduating class (100/100)<br />
 <sub>Thesis advisor: Panagiotis Karampelas, Associate Professor</sub>
 
-### Publications
+### ~/publications
 
-- 📕 &nbsp;**The Use of Artificial Intelligence in Military Simulation Training: Techniques, Applications, and Future Directions**<br />
+- **The Use of Artificial Intelligence in Military Simulation Training: Techniques, Applications, and Future Directions**<br />
   <sub>Book chapter · Springer · 2026</sub>
-- 📄 &nbsp;**From Raw Telemetry to Mission Debriefing: A 3D Visualization Engine and the End-to-End Pipeline for UAS Search-and-Rescue Training Analysis**<br />
+- **From Raw Telemetry to Mission Debriefing: A 3D Visualization Engine and the End-to-End Pipeline for UAS Search-and-Rescue Training Analysis**<br />
   <sub>Journal · *Simulation Modelling Practice and Theory* (Elsevier) · under review</sub>
-- 📄 &nbsp;**Skyris: Deterministic Replay and In-Place Correction for Aircraft Flight-Training Debriefing**<br />
+- **Skyris: Deterministic Replay and In-Place Correction for Aircraft Flight-Training Debriefing**<br />
   <sub>Journal · *Journal of Aerospace Information Systems* (AIAA) · under review</sub>
 
-### Research systems
+### ~/research
 
-- 🛠 &nbsp;**Ikaros**: flight data recorder on a custom STM32F405 PCB, with bare-metal firmware for Mahony AHRS and Kalman filtering and logging at 100 Hz. [Write-up](https://georgekiritsis.com/writing/ikaros-flight-computer.html)
-- 🎮 &nbsp;**Skyris**: C++20 / OpenGL 4.6 engine for deterministic flight replay, with PBR, ECS, adaptive-LOD terrain and Lua scripting. [Write-up](https://georgekiritsis.com/writing/skyris-engine.html)
-- 🌲 &nbsp;**Phase-Aware Isolation Forest**: flags pilot-error events separately for each flight phase, benchmarked against LOF and One-Class SVM. [Write-up](https://georgekiritsis.com/writing/phase-aware-anomaly-detection.html)
+- **Ikaros** &nbsp;<sub>STM32F405 · C</sub><br />
+  Flight data recorder on a custom PCB: bare-metal Mahony AHRS and Kalman filtering, logging at 100 Hz. [Write-up →](https://georgekiritsis.com/writing/ikaros-flight-computer.html)
+- **Skyris** &nbsp;<sub>C++20 · OpenGL 4.6</sub><br />
+  Deterministic flight-replay engine with PBR, ECS, adaptive-LOD terrain and Lua scripting. [Write-up →](https://georgekiritsis.com/writing/skyris-engine.html)
+- **Phase-Aware Isolation Forest**<br />
+  Flags pilot-error events separately for each flight phase, benchmarked against LOF and One-Class SVM. [Write-up →](https://georgekiritsis.com/writing/phase-aware-anomaly-detection.html)
 
-<sub>Code to be released alongside the publications. More long-form writing at [georgekiritsis.com/writing](https://georgekiritsis.com/writing/).</sub>
+<sub>Code to be released alongside the publications. More writing at [georgekiritsis.com/writing](https://georgekiritsis.com/writing/).</sub>
 
-### Open source
+### ~/open-source
 
-- 📝 &nbsp;**[Scribe](https://github.com/Scribe-IDE/Scribe)**: offline LaTeX + Python editor that keeps papers reproducible. Notebook figures and measured values, with their uncertainty, flow into the compiled PDF, and only stale notebooks rerun. [scribe.georgekiritsis.com](https://scribe.georgekiritsis.com)<br /><sub>Rust · TypeScript · Tauri 2</sub>
-- 🔬 &nbsp;**[glassbox](https://github.com/GeorgeKiritsis/glassbox)**: Claude Code skill that explains a computer science idea by running it. It builds step-through figures where every number comes from the real computation, and proves the model with a check before the page is written. Eleven figures across algorithms, machine learning and computer architecture. [Gallery](https://georgekiritsis.github.io/glassbox/)<br /><sub>JavaScript · Node · Agent Skills</sub>
-- 🏛️ &nbsp;**[Living Athens](https://github.com/GeorgeKiritsis/Living-Athens)**: central Athens in 3D, brought to life by live open data. Planes, buses, trolleys, metro and tram move over a miniature of the city, under the real sun, weather and rain. [living-athens.georgekiritsis.com](https://living-athens.georgekiritsis.com/)<br /><sub>TypeScript · three.js · Cloudflare Workers</sub>
-- ⚡ &nbsp;**[csv.h](https://github.com/GeorgeKiritsis/Csv.h)**: single-header C99 RFC 4180 CSV library with a zero-allocation streaming core. Differentially tested over ~19M fields and run through 16.3M libFuzzer executions under ASan/UBSan with no errors; 2.6–4.3× faster than libcsv.<br /><sub>C99</sub>
-- 📓 &nbsp;**[folio.nvim](https://github.com/GeorgeKiritsis/folio.nvim)**: Jupyter notebooks in Neovim, with cells run on a Jupyter kernel and outputs, LaTeX and plots rendered inline.<br /><sub>Lua · Python</sub>
-- 🍎 &nbsp;**[Apple Silicon OpenGL Setup](https://github.com/GeorgeKiritsis/Apple-Silicon-Opengl-Setup-Script)**: one-command OpenGL toolchain (GLFW, GLAD, cglm, sokol) for ARM Macs.<br /><sub>Shell · C</sub>
+- **[Scribe](https://github.com/Scribe-IDE/Scribe)** &nbsp;<a href="https://github.com/Scribe-IDE/Scribe/stargazers"><img src="https://img.shields.io/github/stars/Scribe-IDE/Scribe?style=flat-square&label=%E2%98%85&labelColor=161514&color=2a2825" alt="Scribe stars" align="center" /></a> &nbsp;<sub>Rust · TypeScript · Tauri 2</sub><br />
+  Offline LaTeX + Python editor that keeps papers reproducible: notebook figures and values flow into the PDF, and only stale notebooks rerun. [scribe.georgekiritsis.com →](https://scribe.georgekiritsis.com)
+- **[glassbox](https://github.com/GeorgeKiritsis/glassbox)** &nbsp;<sub>JavaScript · Agent Skills</sub><br />
+  Claude Code skill that explains a CS idea by running it, as step-through figures built from the real computation. [Gallery →](https://georgekiritsis.github.io/glassbox/)
+- **[Living Athens](https://github.com/GeorgeKiritsis/Living-Athens)** &nbsp;<sub>TypeScript · three.js · Cloudflare Workers</sub><br />
+  Central Athens in 3D, with live planes, buses, metro and tram under the real sun and weather. [living-athens.georgekiritsis.com →](https://living-athens.georgekiritsis.com/)
+- **[csv.h](https://github.com/GeorgeKiritsis/Csv.h)** &nbsp;<sub>C99</sub><br />
+  Single-header RFC 4180 CSV library with a zero-allocation streaming core, fuzzed clean and 2.6–4.3× faster than libcsv.
+- **[folio.nvim](https://github.com/GeorgeKiritsis/folio.nvim)** &nbsp;<sub>Lua · Python</sub><br />
+  Jupyter notebooks in Neovim, with outputs, LaTeX and plots rendered inline.
+- **[Apple Silicon OpenGL Setup](https://github.com/GeorgeKiritsis/Apple-Silicon-Opengl-Setup-Script)** &nbsp;<sub>Shell · C</sub><br />
+  One-command OpenGL toolchain (GLFW, GLAD, cglm, sokol) for ARM Macs.
 
-### Production
+### ~/production
 
-- 🌦️ &nbsp;**Official HNMS weather app** (Android · iOS · Web): sole developer across the full stack, from the GRIB-processing backend to the AI-powered map engine and the mobile client.
+- **Official HNMS weather app** &nbsp;<sub>Android · iOS · Web</sub><br />
+  Sole developer across the full stack, from the GRIB-processing backend to the AI-powered map engine and the mobile client.
 
-### Hackathons
+### ~/hackathons
 
-- 🧵 &nbsp;**[Thread AI](https://thread-ai-athens.vercel.app/)**, *Apps4Athens 3.0, City of Athens*: readiness planner for life events such as opening a café, moving house or going freelance. It builds an ordered, source-linked action plan from the national Mitos registry of administrative procedures.
+- **[Thread AI](https://thread-ai-athens.vercel.app/)** &nbsp;<sub>Apps4Athens 3.0 · City of Athens</sub><br />
+  Readiness planner for life events such as opening a café or going freelance, built from the national Mitos registry of procedures.
 
-### Toolbox
+### ~/toolbox
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,rust,python,ts,pytorch,tensorflow,sklearn,fastapi,nginx,linux,git,latex&perline=13" />
-</p>
+<img src="toolbox.svg" alt="Toolbox: C, C++, Rust, Python, TypeScript; PyTorch, TensorFlow, scikit-learn; OpenGL, three.js; STM32, bare-metal C; FastAPI, nginx, Linux, Git; LaTeX, Neovim" width="100%" />
 
 <p align="center"><sub>My development environment is in <a href="https://github.com/GeorgeKiritsis/Dotfiles"><b>Dotfiles</b></a>, the macOS configuration I work in every day.</sub></p>
