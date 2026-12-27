@@ -85,7 +85,8 @@ My work spans bare-metal flight recorders, real-time 3D engines and ML models th
 ### ~/production
 
 - 🌦️ &nbsp;**Official HNMS weather app** &nbsp;<sub>Android · iOS · Web</sub><br />
-  Sole developer across the full stack, from the GRIB-processing backend to the AI-powered map engine and the mobile client.
+  Sole developer across the full stack, from the GRIB-processing backend to the AI-powered map engine and the mobile client.<br />
+  [Google Play →](https://play.google.com/store/apps/details?id=gr.hnms.app.android) &nbsp;·&nbsp; [App Store →](https://apps.apple.com/gr/app/%CE%B5%CE%BC%CF%85/id6809139019)
 
 ### ~/hackathons
 
