@@ -63,6 +63,13 @@ My work spans bare-metal flight recorders, real-time 3D engines and ML models th
 - 🍎 &nbsp;**[Apple Silicon OpenGL Setup](https://github.com/GeorgeKiritsis/Apple-Silicon-Opengl-Setup-Script)** &nbsp;<sub>Shell · C</sub><br />
   One-command OpenGL toolchain (GLFW, GLAD, cglm, sokol) for ARM Macs.
 
+### ~/coursework
+
+- 🌐 &nbsp;**[Static File HTTP Server](https://github.com/GeorgeKiritsis/Static-File-Http-Server)** &nbsp;<sub>C++ · Computer Networks I</sub><br />
+  HTTP server from raw sockets: request parsing, routing, static files with MIME types, and concurrent clients through `select()`.
+- 🕸️ &nbsp;**[Java Web Crawler](https://github.com/GeorgeKiritsis/Java-Web-Crawler)** &nbsp;<sub>Java · Data Structures and Algorithms</sub><br />
+  Recursive crawler that builds the site's link graph as an adjacency matrix and finds its most referenced pages.
+
 ### ~/production
 
 - 🌦️ &nbsp;**Official HNMS weather app** &nbsp;<sub>Android · iOS · Web</sub><br />
