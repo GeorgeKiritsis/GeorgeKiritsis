@@ -32,23 +32,29 @@ My work spans bare-metal flight recorders, real-time 3D engines and ML models th
 ### ~/research
 
 - 🛠 &nbsp;**Ikaros** &nbsp;<sub>STM32F405 · C</sub><br />
-  Flight data recorder on a custom PCB: bare-metal Mahony AHRS and Kalman filtering, logging at 100 Hz. [Write-up →](https://georgekiritsis.com/writing/ikaros-flight-computer.html)
+  Flight data recorder on a custom PCB: bare-metal Mahony AHRS and Kalman filtering, logging at 100 Hz.<br />
+  [Write-up →](https://georgekiritsis.com/writing/ikaros-flight-computer.html)
 - 🎮 &nbsp;**Skyris** &nbsp;<sub>C++20 · OpenGL 4.6</sub><br />
-  Deterministic flight-replay engine with PBR, ECS, adaptive-LOD terrain and Lua scripting. [Write-up →](https://georgekiritsis.com/writing/skyris-engine.html)
+  Deterministic flight-replay engine with PBR, ECS, adaptive-LOD terrain and Lua scripting.<br />
+  [Write-up →](https://georgekiritsis.com/writing/skyris-engine.html)
 - 🌲 &nbsp;**Phase-Aware Isolation Forest**<br />
-  Flags pilot-error events separately for each flight phase, benchmarked against LOF and One-Class SVM. [Write-up →](https://georgekiritsis.com/writing/phase-aware-anomaly-detection.html)
+  Flags pilot-error events separately for each flight phase, benchmarked against LOF and One-Class SVM.<br />
+  [Write-up →](https://georgekiritsis.com/writing/phase-aware-anomaly-detection.html)
 
 <sub>Code to be released alongside the publications. More writing at [georgekiritsis.com/writing](https://georgekiritsis.com/writing/).</sub>
 
 ### ~/open-source
 
-- 📝 &nbsp;**[Scribe](https://github.com/Scribe-IDE/Scribe)** &nbsp;<a href="https://github.com/Scribe-IDE/Scribe/stargazers"><img src="https://img.shields.io/github/stars/Scribe-IDE/Scribe?style=flat-square&label=%E2%98%85%20stars&color=f0b429" alt="Scribe stars" align="center" /></a> &nbsp;<sub>Rust · TypeScript · Tauri 2</sub><br />
-  Offline LaTeX + Python editor that keeps papers reproducible: notebook figures and values flow into the PDF, and only stale notebooks rerun. [scribe.georgekiritsis.com →](https://scribe.georgekiritsis.com)
+- 📝 &nbsp;**[Scribe](https://github.com/Scribe-IDE/Scribe)** &nbsp;<sub>Rust · TypeScript · Tauri 2</sub><br />
+  Offline LaTeX + Python editor that keeps papers reproducible: notebook figures and values flow into the PDF, and only stale notebooks rerun.<br />
+  [scribe.georgekiritsis.com →](https://scribe.georgekiritsis.com)
 - 🔬 &nbsp;**[glassbox](https://github.com/GeorgeKiritsis/glassbox)** &nbsp;<sub>JavaScript · Agent Skills</sub><br />
-  Claude Code skill that explains a CS idea by running it, as step-through figures built from the real computation. [Gallery →](https://georgekiritsis.github.io/glassbox/)
+  Claude Code skill that explains a CS idea by running it, as step-through figures built from the real computation.<br />
+  [Gallery →](https://georgekiritsis.github.io/glassbox/)
   <details><summary><sub>preview</sub></summary><br /><img src="previews/glassbox.webp" alt="glassbox: Dijkstra's algorithm stepped through edge by edge" width="100%" /></details>
 - 🏛️ &nbsp;**[Living Athens](https://github.com/GeorgeKiritsis/Living-Athens)** &nbsp;<sub>TypeScript · three.js · Cloudflare Workers</sub><br />
-  Central Athens in 3D, with live planes, buses, metro and tram under the real sun and weather. [living-athens.georgekiritsis.com →](https://living-athens.georgekiritsis.com/)
+  Central Athens in 3D, with live planes, buses, metro and tram under the real sun and weather.<br />
+  [living-athens.georgekiritsis.com →](https://living-athens.georgekiritsis.com/)
   <details><summary><sub>preview</sub></summary><br /><img src="previews/living-athens.webp" alt="Living Athens: central Athens in 3D with live vehicles" width="100%" /></details>
 - ⚡ &nbsp;**[csv.h](https://github.com/GeorgeKiritsis/Csv.h)** &nbsp;<sub>C99</sub><br />
   Single-header RFC 4180 CSV library with a zero-allocation streaming core, fuzzed clean and 2.6–4.3× faster than libcsv.
