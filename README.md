@@ -46,8 +46,10 @@ My work spans bare-metal flight recorders, real-time 3D engines and ML models th
   Offline LaTeX + Python editor that keeps papers reproducible: notebook figures and values flow into the PDF, and only stale notebooks rerun. [scribe.georgekiritsis.com →](https://scribe.georgekiritsis.com)
 - 🔬 &nbsp;**[glassbox](https://github.com/GeorgeKiritsis/glassbox)** &nbsp;<sub>JavaScript · Agent Skills</sub><br />
   Claude Code skill that explains a CS idea by running it, as step-through figures built from the real computation. [Gallery →](https://georgekiritsis.github.io/glassbox/)
+  <details><summary><sub>preview</sub></summary><br /><img src="previews/glassbox.webp" alt="glassbox: Dijkstra's algorithm stepped through edge by edge" width="100%" /></details>
 - 🏛️ &nbsp;**[Living Athens](https://github.com/GeorgeKiritsis/Living-Athens)** &nbsp;<sub>TypeScript · three.js · Cloudflare Workers</sub><br />
   Central Athens in 3D, with live planes, buses, metro and tram under the real sun and weather. [living-athens.georgekiritsis.com →](https://living-athens.georgekiritsis.com/)
+  <details><summary><sub>preview</sub></summary><br /><img src="previews/living-athens.webp" alt="Living Athens: central Athens in 3D with live vehicles" width="100%" /></details>
 - ⚡ &nbsp;**[csv.h](https://github.com/GeorgeKiritsis/Csv.h)** &nbsp;<sub>C99</sub><br />
   Single-header RFC 4180 CSV library with a zero-allocation streaming core, fuzzed clean and 2.6–4.3× faster than libcsv.
 - 📓 &nbsp;**[folio.nvim](https://github.com/GeorgeKiritsis/folio.nvim)** &nbsp;<sub>Lua · Python</sub><br />
