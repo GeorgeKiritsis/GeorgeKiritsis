@@ -74,6 +74,9 @@ My work spans bare-metal flight recorders, real-time 3D engines and ML models th
   Jupyter notebooks in Neovim, with outputs, LaTeX and plots rendered inline.
 - 🍎 &nbsp;**[Apple Silicon OpenGL Setup](https://github.com/GeorgeKiritsis/Apple-Silicon-Opengl-Setup-Script)** &nbsp;<sub>Shell · C</sub><br />
   One-command OpenGL toolchain (GLFW, GLAD, cglm, sokol) for ARM Macs.
+- 🕹️ &nbsp;**[CHIP-8 Emulator](https://github.com/GeorgeKiritsis/Chip-8-Emulator)** *(unfinished)* &nbsp;<sub>C99 · SDL2</sub><br />
+  CHIP-8 interpreter in C. The SDL2 window and main loop work; the CPU is next.<br />
+  [Roadmap →](https://github.com/GeorgeKiritsis/Chip-8-Emulator#roadmap)
 
 ### ~/coursework
 
